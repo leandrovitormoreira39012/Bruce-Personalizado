@@ -11,8 +11,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Código
+      - name: Checkout Código (com Submódulos)
         uses: actions/checkout@v4
+        with:
+          submodules: recursive
 
       - name: Configurar Python
         uses: actions/setup-python@v5
